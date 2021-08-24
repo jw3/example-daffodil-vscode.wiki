@@ -1,4 +1,4 @@
-The extension and backend were at one point tested against the DFDL schemas available at https://github.com/DFDLSchemas
+The extension and backend were tested at various points against the DFDL schemas available at https://github.com/DFDLSchemas
 
 
 | Data Format  | Pass/Fail |
