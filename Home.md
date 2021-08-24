@@ -71,6 +71,8 @@ Note the use of `${workspaceFolder}` for files in the VSCode workspace and the a
 
 Using the launch profile above you'd see a `DFDL parse: My Data` menu item at the top of the "Run and Debug" pane (Command-Shift-D). Then press the "play" button to start the debugging session.
 
+![launch-debug](https://user-images.githubusercontent.com/1545372/130599643-cb4b7aba-7dda-46de-8166-762c79336d58.gif)
+
 In the Terminal you'll see log output from the debugger backend:
 
 ```plain
@@ -102,48 +104,3 @@ Your schema file will also be loaded in VS Code and there should be a visible ma
   * Click the play button in the top right, you will get two options:
     * Option 1 = `Debug File` - This will allow for the user to fully step through the schema (WIP), once fully completed will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
     * Option 2 = `Run File` - This will just run the schema through producing the infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
-
-## Build and Run as a developer 
-
-* Clone the project [https://github.com/jw3/example-daffodil-vscode.git](https://github.com/jw3/example-daffodil-vscode.git)
-* Open the project folder in VS Code.
-* Run `yarn` to update the local dependencies.
-* Press `F5` to build and launch Daffodil Debug in another VS Code window.
-
-## Current status of the plugin
-
-The extension and backend tested against the extensions available at https://github.com/DFDLSchemas
-
-## What data formats work
-
-
-| Data Format  | Pass/Fail |
-|--------------|-----------|
-| Syslog       | Pass      |
-| vCard        | Pass      |
-| BMP          | Pass      |
-| CSV          | Pass      |
-| NITF         | Pass      |
-| shapeFile    | Pass      |
-| SWIFT-MT     | N/A       |
-| QuasiXML     | Pass      |
-| PCAP         | Pass      |
-| PNG          | Pass      |
-| EDIFACT      | Pass      |
-| iCalendar    | Pass      |
-| ISO8583      | Pass      |
-| mil-std-2045 | Pass      |
-| MagVar       | Pass      |
-| NACHA        | Pass      |
-| IBM4690-TLOG | Pass      |
-| JPEG         | Pass      |
-| GIF          | Pass      |
-| HL7-v2.7     | N/A       |
-| HIPAA-5010   | N/A       |
-| IPFIX        | Pass      |
-| Cobol        | N/A       |
-| GeoNames     | Pass      |
-
-
-## Reference
-- https://code.visualstudio.com/docs/extensions/example-debuggers
