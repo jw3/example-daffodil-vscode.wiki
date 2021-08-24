@@ -104,3 +104,12 @@ Your schema file will also be loaded in VS Code and there should be a visible ma
   * Click the play button in the top right, you will get two options:
     * Option 1 = `Debug File` - This will allow for the user to fully step through the schema (WIP), once fully completed will produce a infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
     * Option 2 = `Run File` - This will just run the schema through producing the infoset to a file named `SCHEMA-infoset.xml` which it then opened as well.
+
+
+## Custom views
+
+### Infoset tools
+
+Find the infoset tools from the command menu
+
+![infoset-tools](https://user-images.githubusercontent.com/1545372/130602144-29df81f1-b397-48be-be01-dc7eeaf1eccc.gif)
