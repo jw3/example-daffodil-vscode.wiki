@@ -5,6 +5,12 @@
 
 This is a VS Code extension which enables the interactive debugging of DFDL schema parsing using [Apache Daffodil](https://daffodil.apache.org/).
 
+## Prerequisites
+
+This guide assumes you have Visual Studio Code (VS Code) and a Java Runtime Environment installed.
+- [Install VS Code](https://code.visualstudio.com/download)
+- [Install JRE](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
+
 ## Installation
 
 Until the extension is available in the [VS Code Extension Marketplace](https://marketplace.visualstudio.com/vscode), please download the latest `.vsix` file from the [releases page](https://github.com/jw3/example-daffodil-vscode/releases). Then install it by either:
