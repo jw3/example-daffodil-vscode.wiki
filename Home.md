@@ -50,9 +50,7 @@ Once the launch.json has been created it will look something like this
 }
 ```
 
-**Important**: There is an existing issue with file selection that is being resolved.  Until then you'll need to modify the launch profile program and data paths:
-1. map the `program` element to your schema file
-2. map `data` to the data file you want to parse
+This default configuration will prompt you to select the schema and data files.  You can also map the "program" and "data" elements to your files to avoid being prompted each time.
 
 Note the use of `${workspaceFolder}` for files in the VSCode workspace and the absolute paths for files outside of it.
 
