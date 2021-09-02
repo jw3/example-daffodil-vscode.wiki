@@ -9,7 +9,7 @@ This is a VS Code extension which enables the interactive debugging of DFDL sche
 
 This guide assumes you have Visual Studio Code (VS Code) and a Java Runtime Environment installed.
 - [Install VS Code](https://code.visualstudio.com/download)
-- [Install JRE](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB) >= 11
+- [Install Java Runtime 11 or greater](https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm#BGBFJHAB)
 
 ## Installing the Daffodil Debugger extension
 
