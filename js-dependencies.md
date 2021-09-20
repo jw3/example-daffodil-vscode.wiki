@@ -1,3 +1,4 @@
+```
 yarn run v1.22.5
 $ /tmp/vscode-mock-debug/node_modules/.bin/license-checker
 ├─ @babel/code-frame@7.12.11
@@ -4244,3 +4245,4 @@ $ /tmp/vscode-mock-debug/node_modules/.bin/license-checker
    └─ licenseFile: /tmp/vscode-mock-debug/node_modules/yocto-queue/license
 
 Done in 1.50s.
+```
