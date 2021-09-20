@@ -1,3 +1,5 @@
+> yarn license-checker > js-licenses.txt
+
 ```
 yarn run v1.22.5
 $ /tmp/vscode-mock-debug/node_modules/.bin/license-checker
