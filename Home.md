@@ -28,7 +28,7 @@ Debugging a schema needs both the schema to use and a data file to parse. Curren
 ![]( https://user-images.githubusercontent.com/1545372/130598508-ed4ac8df-ec93-4f45-8ef8-d2668234aff6.gif)
 
 Alternatively, to create the launch profile you may be able to
-1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. You may have existing `configurations, or it may be empty.
+1. Select `Run -> Open Configurations` from the VS Code menubar. This will load a `launch.json` file into the editor. You may have existing `configurations`, or it may be empty.
 2. Press `Add Configuration...` and select the `Daffodil Debug - Launch` option.
 
 
