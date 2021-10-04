@@ -124,3 +124,21 @@ Find the infoset tools from the command menu (Mac = Command+Shift+P, Windows/Lin
 Find the hex view from the command menu (Mac = Command+Shift+P, Windows/Linux = Ctrl+Shift+P)
 
 ![hex-view](https://user-images.githubusercontent.com/1545372/130602743-14b9a29e-6c1e-44d9-b1d6-80ccacaca6e3.gif)
+
+## Common Errors
+
+1. Wrong JDK.  Be sure you're running Java 11.
+
+On MacOS, using Homebrew:
+```
+brew install java11
+
+```
+Add change `JAVA_HOME` in your ~/.zshrc or equivalant:
+```
+# Java 11
+export JAVA_HOME=/usr/local/Cellar/openjdk@11/11.0.12
+```
+Be sure `code` is in your `PATH` by following the instructions [here](https://code.visualstudio.com/docs/setup/mac).
+
+With `JAVA_HOME` set to the Java 11 install, run `code` in your shell terminal.
